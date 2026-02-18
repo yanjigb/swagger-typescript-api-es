@@ -44,7 +44,7 @@
     "@types/prettier": "^3.0.0",
     "@types/swagger-schema-official": "^2.0.25",
     "@types/swagger2openapi": "^7.0.4",
-    "bumpp": "^9.2.1",
+    "bumpp": "^10.4.1",
     "esno": "^0.16.3",
     "git-scm-hooks": "^0.0.7",
     "tslib": "^2.6.2",
